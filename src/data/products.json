@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White Shirt",
+    "category": "Men",
+    "price": 45,
+    "image": "/images/products/men-shirt.avif",
+    "tag": "BESTSELLER"
+  },
+  {
+    "id": 2,
+    "name": "Modern Formal Outfit",
+    "category": "Men",
+    "price": 75,
+    "image": "/images/products/men-formal.avif",
+    "tag": "NEW"
+  },
+  {
+    "id": 3,
+    "name": "Essential Women's Shirt",
+    "category": "Women",
+    "price": 42,
+    "image": "/images/products/women-shirt.jpg",
+    "tag": "POPULAR"
+  },
+  {
+    "id": 4,
+    "name": "Neutral Style Collection",
+    "category": "Women",
+    "price": 89,
+    "image": "/images/products/women-collection.jpg",
+    "tag": "NEW"
+  },
+  {
+    "id": 5,
+    "name": "Classic Black Outfit",
+    "category": "Women",
+    "price": 65,
+    "image": "/images/products/women-black.avif",
+    "tag": "TRENDING"
+  },
+  {
+    "id": 6,
+    "name": "Everyday Clothing Set",
+    "category": "Kids",
+    "price": 35,
+    "image": "/images/products/clothing-collection.avif",
+    "tag": "NEW"
+  }
+]
